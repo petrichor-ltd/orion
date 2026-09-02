@@ -261,3 +261,9 @@
 
 - Removing an image background means delivering a real alpha-channel PNG/WebP; CSS blend modes are not an acceptable substitute.
 - Validate transparent corners, internal cutouts, edge color, and the final rendered composition before replacing a product asset in every website location.
+
+## 2026-09-02 prompt 29
+
+- This repository is scoped to the public Orion static website. Keep only runtime website source and referenced production assets under version control.
+- Ignore local build directories, generated documents, contracts, PDFs, QA output, design references, client-specific collateral, retired branded assets, and operating-system metadata.
+- When removing previously tracked non-website files, preserve the local copies and remove them from the Git index only.
