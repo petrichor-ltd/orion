@@ -16,13 +16,11 @@ const translations = {
       closeMenu: "關閉選單",
       language: "語言切換",
       highlights: "平台重點",
-      capabilityProof: "能力證明",
       commercialFraming: "商業定位",
       productScene: "Orion 產品情境",
       productEvidence: "Orion 證據展示情境",
       kitVisual: "Orion 研究套組視覺",
       sleepSeries: "六款實際測試香氣樣本",
-      sessionDemo: "互動式 Orion 測試流程展示",
       analytics: "動態 EEG 分析預覽",
       demoIntents: "預約目的",
       leadForm: "Orion 展示預約表單",
@@ -37,8 +35,7 @@ const translations = {
     },
     cta: {
       demo: "預約展示",
-      session: "查看一次測試",
-      workflow: "查看流程",
+      workflow: "查看測試流程",
       contact: "聯絡我們",
       bookTest: "預約測試體驗",
     },
@@ -53,20 +50,6 @@ const translations = {
       kit: "可現場展示與試測",
       cloud: "資料與報告可累積",
     },
-    proofStrip: {
-      deviceLabel: "完整套組",
-      deviceTitle: "硬體、香氣、介面、報告",
-      deviceBody: "展示時看得到完整產品，不只是一段概念。",
-      protocolLabel: "測試流程",
-      protocolTitle: "從基準到嗅聞",
-      protocolBody: "固定流程，讓每次測試能被比較。",
-      recordsLabel: "結果輸出",
-      recordsTitle: "分數與報告",
-      recordsBody: "測試後產生推薦、指標與報告。",
-      demoLabel: "導入下一步",
-      demoTitle: "展示後安排試測",
-      demoBody: "快速確認場域、樣本與合作節奏。",
-    },
     problem: {
       kicker: "產品價值",
       title: "把感受，變成可以討論的資料。",
@@ -77,7 +60,7 @@ const translations = {
       point2Title: "六款香氣比較",
       point2Body: "同一流程比較六款香氣，形成推薦方向。",
       point3Title: "腦波指標",
-      point3Body: "SRI/ARI 對照個人基準，呈現香氣反應。",
+      point3Body: "SRI 對照個人基準，呈現香氣反應。",
       point4Title: "報告可交付",
       point4Body: "PDF 與雲端紀錄讓會後討論有共同依據。",
     },
@@ -91,50 +74,6 @@ const translations = {
       point3: "長期累積：紀錄形成資料資產",
       visualLabel: "報告範例",
       visualValue: "從測試結果到 PDF 報告",
-    },
-    session: {
-      kicker: "產品展示",
-      title: "一次測試，五個關鍵狀態。",
-      body:
-        "從基準、嗅聞、訊號到 SRI/ARI 與雲端紀錄，展示 Orion 如何把流程收斂成結果。",
-      panelTitle: "Orion 測試流程",
-      step0Title: "個人基準",
-      step0Body: "建立個人基準",
-      step1Title: "香氣試驗",
-      step1Body: "引導嗅聞與休息",
-      step2Title: "腦波訊號",
-      step2Body: "擷取頻帶特徵",
-      step3Title: "SRI / ARI",
-      step3Body: "產生可比較分數",
-      step4Title: "雲端紀錄",
-      step4Body: "保存研究紀錄",
-      steps: [
-        {
-          phase: "個人基準",
-          score: "--",
-          caption: "建立無香氣基準。",
-        },
-        {
-          phase: "嗅聞階段",
-          score: "第 3 段",
-          caption: "依畫面與語音進入嗅聞。",
-        },
-        {
-          phase: "腦波訊號",
-          score: "5 頻帶",
-          caption: "擷取五個頻帶特徵。",
-        },
-        {
-          phase: "SRI / ARI",
-          score: "78",
-          caption: "與個人基準比較後產生指標。",
-        },
-        {
-          phase: "雲端紀錄",
-          score: "已保存",
-          caption: "保存紀錄，方便後續檢視。",
-        },
-      ],
     },
     workflow: {
       title: "四步完成測試。",
@@ -150,7 +89,7 @@ const translations = {
     },
     step3: {
       title: "裝置端評分",
-      body: "擷取頻帶特徵並計算 SRI/ARI。",
+      body: "擷取頻帶特徵並計算 SRI。",
     },
     step4: {
       title: "同步雲端",
@@ -296,13 +235,11 @@ const translations = {
       closeMenu: "Close menu",
       language: "Language switch",
       highlights: "Platform highlights",
-      capabilityProof: "Capability proof",
       commercialFraming: "Commercial framing",
       productScene: "Orion product scene",
       productEvidence: "Orion evidence scene",
       kitVisual: "Orion research kit visual",
       sleepSeries: "Six real aroma test samples",
-      sessionDemo: "Interactive Orion session demo",
       analytics: "Animated EEG analytics preview",
       demoIntents: "Demo intents",
       leadForm: "Orion demo request form",
@@ -317,8 +254,7 @@ const translations = {
     },
     cta: {
       demo: "Book a research demo",
-      session: "See one session",
-      workflow: "See workflow",
+      workflow: "See test workflow",
       contact: "Contact us",
       bookTest: "Book a test session",
     },
@@ -333,20 +269,6 @@ const translations = {
       kit: "Ready for live demos and tests",
       cloud: "Data and reports can accumulate",
     },
-    proofStrip: {
-      deviceLabel: "Complete kit",
-      deviceTitle: "Hardware, aromas, app, and report",
-      deviceBody: "A complete product is visible during the demo.",
-      protocolLabel: "Test flow",
-      protocolTitle: "Baseline to exposure",
-      protocolBody: "A fixed flow makes each session comparable.",
-      recordsLabel: "Result output",
-      recordsTitle: "Scores and reports",
-      recordsBody: "Each session produces recommendations, indicators, and a report.",
-      demoLabel: "Next step",
-      demoTitle: "Demo to trial",
-      demoBody: "Align on setting, samples, and collaboration rhythm.",
-    },
     problem: {
       kicker: "Product value",
       title: "Turn feeling into data teams can discuss.",
@@ -357,7 +279,7 @@ const translations = {
       point2Title: "Compare six aromas",
       point2Body: "One flow compares six scents and forms recommendation direction.",
       point3Title: "EEG indicators",
-      point3Body: "SRI/ARI compares each response with a personal baseline.",
+      point3Body: "SRI compares each response with a personal baseline.",
       point4Title: "Deliver the report",
       point4Body: "PDF and cloud records give follow-up discussions a shared reference.",
     },
@@ -371,50 +293,6 @@ const translations = {
       point3: "Long-term records: sessions become a data asset",
       visualLabel: "Report sample",
       visualValue: "From session result to PDF report",
-    },
-    session: {
-      kicker: "Product demo",
-      title: "One test, five key states.",
-      body:
-        "From baseline, scent exposure, and EEG signal to SRI/ARI and cloud record, Orion turns the flow into a clear result.",
-      panelTitle: "Orion session",
-      step0Title: "Baseline",
-      step0Body: "Create personal baseline",
-      step1Title: "Fragrance trial",
-      step1Body: "Guide smell and rest",
-      step2Title: "EEG signal",
-      step2Body: "Extract band features",
-      step3Title: "SRI / ARI",
-      step3Body: "Generate comparable scores",
-      step4Title: "Cloud record",
-      step4Body: "Save research record",
-      steps: [
-        {
-          phase: "Baseline",
-          score: "--",
-          caption: "Create a no-fragrance baseline.",
-        },
-        {
-          phase: "Smell phase",
-          score: "Trial 3",
-          caption: "Guide the participant through scent exposure.",
-        },
-        {
-          phase: "EEG signal",
-          score: "5 bands",
-          caption: "Extract five band features.",
-        },
-        {
-          phase: "SRI / ARI",
-          score: "78",
-          caption: "Compare the response against baseline.",
-        },
-        {
-          phase: "Cloud record",
-          score: "Saved",
-          caption: "Save the record for later review.",
-        },
-      ],
     },
     workflow: {
       title: "Complete a test in four steps.",
@@ -430,7 +308,7 @@ const translations = {
     },
     step3: {
       title: "On-device scoring",
-      body: "Extract band features and compute SRI/ARI.",
+      body: "Extract band features and compute SRI.",
     },
     step4: {
       title: "Cloud sync",
@@ -568,18 +446,9 @@ const header = document.querySelector("[data-header]");
 const menuButton = document.querySelector("[data-menu-button]");
 const mobileNav = document.querySelector("[data-mobile-nav]");
 const languageButtons = document.querySelectorAll("[data-lang-option]");
-const sessionButtons = document.querySelectorAll("[data-session-step]");
-const demoVisual = document.querySelector("[data-demo-visual]");
-const sessionPhase = document.querySelector("[data-session-phase]");
-const sessionScore = document.querySelector("[data-session-score]");
-const sessionCaption = document.querySelector("[data-session-caption]");
 const leadForm = document.querySelector("[data-lead-form]");
 const formStatus = document.querySelector("[data-form-status]");
-const tiltTargets = document.querySelectorAll("[data-tilt]");
 const demoBookingElements = document.querySelectorAll("[data-demo-booking]");
-
-let activeSessionStep = 0;
-const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
 
 const getValue = (language, key) =>
   key.split(".").reduce((value, part) => (value ? value[part] : undefined), translations[language]);
@@ -651,25 +520,6 @@ const updateMenuLabel = () => {
   menuButton.setAttribute("aria-label", getValue(language, isOpen ? "aria.closeMenu" : "aria.openMenu"));
 };
 
-const updateSessionDemo = (index = activeSessionStep) => {
-  const language = getCurrentLanguage();
-  const steps = translations[language].session.steps;
-  const normalizedIndex = Number.isInteger(index) && steps[index] ? index : 0;
-  activeSessionStep = normalizedIndex;
-  const step = steps[normalizedIndex];
-
-  if (demoVisual) demoVisual.dataset.activeStep = String(normalizedIndex);
-  if (sessionPhase) sessionPhase.textContent = step.phase;
-  if (sessionScore) sessionScore.textContent = step.score;
-  if (sessionCaption) sessionCaption.textContent = step.caption;
-
-  sessionButtons.forEach((button) => {
-    const isActive = Number(button.dataset.sessionStep) === normalizedIndex;
-    button.classList.toggle("is-active", isActive);
-    button.setAttribute("aria-pressed", String(isActive));
-  });
-};
-
 const applyLanguage = (language) => {
   const nextLanguage = translations[language] ? language : "zh";
   document.documentElement.lang = nextLanguage === "zh" ? "zh-Hant" : "en";
@@ -697,7 +547,6 @@ const applyLanguage = (language) => {
     button.setAttribute("aria-pressed", String(isActive));
   });
 
-  updateSessionDemo(activeSessionStep);
   updateMenuLabel();
 };
 
@@ -711,29 +560,6 @@ setHeaderState();
 
 languageButtons.forEach((button) => {
   button.addEventListener("click", () => applyLanguage(button.dataset.langOption));
-});
-
-sessionButtons.forEach((button) => {
-  const activate = () => updateSessionDemo(Number(button.dataset.sessionStep));
-  button.addEventListener("click", activate);
-  button.addEventListener("mouseenter", activate);
-  button.addEventListener("focus", activate);
-});
-
-tiltTargets.forEach((target) => {
-  target.addEventListener("pointermove", (event) => {
-    if (reducedMotionQuery.matches || !window.matchMedia("(pointer: fine)").matches) return;
-    const rect = target.getBoundingClientRect();
-    const x = (event.clientX - rect.left) / rect.width - 0.5;
-    const y = (event.clientY - rect.top) / rect.height - 0.5;
-    target.style.setProperty("--tilt-x", `${(-y * 3).toFixed(2)}deg`);
-    target.style.setProperty("--tilt-y", `${(x * 3).toFixed(2)}deg`);
-  });
-
-  target.addEventListener("pointerleave", () => {
-    target.style.removeProperty("--tilt-x");
-    target.style.removeProperty("--tilt-y");
-  });
 });
 
 if (SHOW_DEMO_BOOKING === 1 && leadForm) {
@@ -765,22 +591,20 @@ if (menuButton && mobileNav) {
   });
 }
 
-const visibleObserver = new IntersectionObserver(
+const dashboardObserver = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;
       entry.target.classList.add("is-visible");
-
-      if (entry.target.matches(".dashboard-panel")) {
-        runCounters(entry.target);
-      }
+      runCounters(entry.target);
+      dashboardObserver.unobserve(entry.target);
     });
   },
   { threshold: 0.18, rootMargin: "0px 0px -8% 0px" },
 );
 
-document.querySelectorAll(".reveal, .dashboard-panel").forEach((element) => {
-  visibleObserver.observe(element);
+document.querySelectorAll(".dashboard-panel").forEach((element) => {
+  dashboardObserver.observe(element);
 });
 
 const steps = Array.from(document.querySelectorAll(".step"));

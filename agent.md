@@ -267,3 +267,20 @@
 - This repository is scoped to the public Orion static website. Keep only runtime website source and referenced production assets under version control.
 - Ignore local build directories, generated documents, contracts, PDFs, QA output, design references, client-specific collateral, retired branded assets, and operating-system metadata.
 - When removing previously tracked non-website files, preserve the local copies and remove them from the Git index only.
+
+## 2026-09-06 prompt 30
+
+- Before another visual revision, audit the rendered desktop and mobile page as a complete product story: section purpose, repeated claims, page length, responsive density, bilingual parity, feature flags, and image integrity.
+- Prioritize a concise product narrative over adding more effects or content. The strongest existing product visuals should carry the page, while weak or duplicated explanatory sections should be removed.
+
+## 2026-09-06 prompt 31
+
+- When implementation is approved, use a subtractive redesign: preserve the hero, real four-step workflow, report, science, use cases, kit, and team; remove duplicated proof and process interfaces.
+- Keep the supplier-safe booking flag disabled, use SRI-only public copy, and verify both languages at desktop and mobile sizes before considering the revision complete.
+- Version static CSS and JavaScript URLs when a deployment may otherwise serve stale bilingual content or layout rules.
+
+## 2026-09-06 prompt 32
+
+- Do not hide core website content behind scroll-triggered opacity. A static product page must remain complete during fast scrolling, local-file viewing, full-page capture, script delay, and reduced-motion use.
+- Avoid long-distance native smooth scrolling with a fixed header; navigation should land immediately at the section's existing scroll margin.
+- Keep motion limited to self-contained visuals such as product float, signal drawing, counters, and workflow state so animation cannot be mistaken for broken layout.
