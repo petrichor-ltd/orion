@@ -92,7 +92,7 @@
 
 ## 2026-07-12 prompt
 
-- Exhibition collateral should use the product name `Orion AI` and company name `Petrichor Consulting Co., Ltd.`.
+- Exhibition collateral should use the product name `Orion AI` and the approved company name for that document.
 - The primary one-page format is English A4 portrait, aimed at non-technical visitors, potential buyers, suppliers, distributors, agency partners, and funding-oriented audiences.
 - Lead with the real product kit and a simple four-step experience; keep technical depth restrained while preserving credibility through baseline comparison, SRI / ARI indicators, cloud records, and a deliverable report.
 - The conversion goal is direct inquiry about product pricing, distributor terms, agency partnerships, and live demonstrations.
@@ -101,7 +101,7 @@
 
 - For exhibition one-page DM work, benchmark current sell-sheet guidance and apply a closed-loop review: compile, validate A4/page count, render, inspect visually, and decode the embedded QR from the final rendered page.
 - Prioritize the product over company or commercial detail. Use the real kit photo, live EEG interface, and result-report screenshot so a passerby can understand the product within seconds.
-- Keep the CTA simple: invite interested visitors to contact Petrichor Consulting Co., Ltd.; detailed pricing and agency terms can follow in conversation.
+- Keep the CTA simple: invite interested visitors to contact the team. Detailed pricing and agency terms can follow in conversation.
 - Use the supplied official LINE QR image without cropping, rotation, filters, or destructive resampling, and verify it resolves to `https://lin.ee/XXL9DlJ` after final PDF rendering.
 
 ## 2026-07-13 prompt
@@ -135,7 +135,7 @@
 
 ## 2026-07-13 prompt 5
 
-- Official names are `Orion AI` and `Petrichor Consulting Co., Ltd.`. Treat `Orient AI` and `Patrick Kerr's Consulting CEO` as transcription errors and never publish them.
+- Use `Orion AI` as the product name. Treat `Orient AI` and `Patrick Kerr's Consulting CEO` as transcription errors.
 
 ## 2026-07-13 prompt 6
 
@@ -213,14 +213,13 @@
 - Website demo-booking visibility must be controlled by one numeric JavaScript flag: `SHOW_DEMO_BOOKING = 0` hides the header CTA, hero CTA, and green contact section; changing it to `1` restores all three.
 - When booking is hidden, remove dead contact navigation and avoid running hidden form or particle-canvas behavior.
 - Public sample labels are temporary product codes `C000` through `C005` in both languages; internal aroma keys may remain unchanged.
-- The legal company name is `欖亞顧問股份有限公司` and Unified Business No. is `00230169`.
 - The one-page website needs a bilingual team section describing user-needs discovery, product validation, programming, Android and embedded integration, device data streaming, and iterative product maturity.
 
 ## 2026-07-19 prompt 20
 
 - Do not use `more than one year` as a standalone proof point in the team section. Duration alone is weak evidence and reads awkwardly when isolated.
 - Make the team story persuasive through demonstrated system scope and product outcomes: complete hardware-software integration, real workflow validation, stable operation, repeatable testing, and deliverable reports.
-- Keep legal registration details visible but visually secondary. The primary hierarchy should explain what the team built, how it works across disciplines, and how it is validated.
+- The team section should explain what the team built, how it works across disciplines, and how it is validated.
 
 ## 2026-07-19 prompt 21
 
@@ -236,11 +235,11 @@
 
 ## 2026-07-19 prompt 23
 
-- The official English company name is `Petrichor Consulting Co., Ltd.`. Use it throughout the English website; keep `欖亞顧問股份有限公司` in Traditional Chinese.
+- Keep the team name consistent across the two website languages.
 
 ## 2026-07-20 prompt 24
 
-- Before closing a website revision, rerun the complete pending-work audit: static syntax, bilingual content, feature-flag state, sample codes, legal company details, navigation, desktop layout, and mobile overflow.
+- Before closing a website revision, rerun the complete pending-work audit: static syntax, bilingual content, feature-flag state, sample codes, team identity, navigation, desktop layout, and mobile overflow.
 - A task is not complete merely because the requested text exists; verify the rendered state and confirm hidden sections do not leave dead navigation or background work.
 
 ## 2026-07-20 prompt 25
@@ -284,3 +283,38 @@
 - Do not hide core website content behind scroll-triggered opacity. A static product page must remain complete during fast scrolling, local-file viewing, full-page capture, script delay, and reduced-motion use.
 - Avoid long-distance native smooth scrolling with a fixed header; navigation should land immediately at the section's existing scroll margin.
 - Keep motion limited to self-contained visuals such as product float, signal drawing, counters, and workflow state so animation cannot be mistaken for broken layout.
+
+## 2026-09-06 prompt 33
+
+- Mobile QA must check internal component intersections, not only document-level horizontal overflow; badges, labels, scores, and localized status text must never cover one another.
+- A fixed mobile header should form a stable full-width top edge so content from the previous section cannot appear above it after anchor navigation.
+- Investor-facing data visuals must look complete at every visible animation frame. Decorative motion may not make a chart or product state resemble an unfinished render.
+
+## 2026-09-07 prompt 34
+
+- Orion social avatars should communicate EEG sensing and fragrance perception through one simple abstract mark, without text or third-party product imagery.
+- Keep the complete mark inside a circular-crop safe area and verify it at both profile size and 40px list size before adopting it.
+
+## 2026-09-07 prompt 35
+
+- Prefer the established blue Android App symbol for Orion social avatars instead of combining multiple EEG and fragrance metaphors.
+- The LINE avatar should contain only the existing blue geometric mark on a solid dark navy field, with no secondary decoration.
+
+## 2026-12-01 prompt 36
+
+- In client introductions, present Orion AI as a self-developed product example spanning EEG device integration, Android, web and administration, cloud data storage, and report generation.
+- Describe industrial AI, workflow automation, and R&D productivity as potential project scopes. Claim sales or industry deployments only when confirmed.
+
+## 2026-12-01 prompt 37
+
+- Pair client-ready introductory copy with an A4 technical brief when asked for a PDF. Explain the Orion AI architecture with verified product details and use measurable acceptance criteria for proposed projects.
+- Store external collateral and its source in the ignored document directories. Render and inspect every PDF page before sharing.
+
+## 2026-12-02 prompt 38
+
+- For a targeted client brief, cross-check recipient fit, product evidence, and localized copy. Lead with the customer's use cases and make each pilot's inputs and acceptance criteria concrete.
+- Localize headings, captions, and PDF metadata together. Retain the official English company name, and show original product data views without exposing unrelated interface text or participant details.
+
+## 2026-12-11 prompt 39
+
+- Use Orion AI Lab as the team identity in both website languages, including the HTML fallback, translated team copy, and footer. Omit company registration numbers and retired branding from public website files.

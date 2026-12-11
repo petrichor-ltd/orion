@@ -24,7 +24,7 @@ const translations = {
       analytics: "動態 EEG 分析預覽",
       demoIntents: "預約目的",
       leadForm: "Orion 展示預約表單",
-      companyRecord: "公司登記資訊",
+      labInfo: "團隊資訊",
     },
     nav: {
       product: "產品",
@@ -148,12 +148,10 @@ const translations = {
       kicker: "關於團隊",
       title: "從腦波訊號到報告，整合成一套完整系統。",
       body:
-        "欖亞顧問股份有限公司以真實使用需求為起點，整合 Android、嵌入式架構、設備資料串流、演算法驗證與場域測試，完成從腦波擷取到報告交付的一體化產品流程。",
+        "Orion AI Lab 以真實使用需求為起點，整合 Android、嵌入式架構、設備資料串流、演算法驗證與場域測試，完成從腦波擷取到報告交付的一體化產品流程。",
       leadershipBody:
         "Orion 由具美國知名外商經驗的資深工程師與技術主管，攜手投資專業人士、商業拓展主管、區域商業總監及財務分析總監共同打造，兼顧系統架構、使用體驗與商業落地。",
-      companyLabel: "公司資訊",
-      companyName: "欖亞顧問股份有限公司",
-      taxIdLabel: "統一編號",
+      labLabel: "研發團隊",
       productLabel: "核心產品",
       productValue: "Orion AI",
       discoveryTitle: "需求研究與產品驗證",
@@ -208,7 +206,6 @@ const translations = {
       mailClosing: "謝謝，期待與你們聯絡。",
     },
     footer: {
-      company: "欖亞顧問股份有限公司 · 統一編號 00230169",
       product: "Orion EEG 香氛研究平台",
       summary: "僅用於研究與產品評估，不作為醫療診斷工具。",
     },
@@ -243,7 +240,7 @@ const translations = {
       analytics: "Animated EEG analytics preview",
       demoIntents: "Demo intents",
       leadForm: "Orion demo request form",
-      companyRecord: "Company registration information",
+      labInfo: "Team information",
     },
     nav: {
       product: "Product",
@@ -367,12 +364,10 @@ const translations = {
       kicker: "About the team",
       title: "From EEG signal to report, built as one integrated system.",
       body:
-        "Petrichor Consulting Co., Ltd. integrates Android, embedded systems, device data streaming, algorithm validation, and field testing into one stable flow from EEG capture to report delivery.",
+        "Orion AI Lab integrates Android, embedded systems, device data streaming, algorithm validation, and field testing into one stable flow from EEG capture to report delivery.",
       leadershipBody:
         "Orion is built by senior engineers and technology leaders with experience at leading U.S. multinationals, together with investment professionals, business development leaders, regional commercial directors, and financial analysis directors. The result is a system shaped for technical integrity, user experience, and commercial adoption.",
-      companyLabel: "Company information",
-      companyName: "Petrichor Consulting Co., Ltd.",
-      taxIdLabel: "Unified Business No.",
+      labLabel: "Research and development team",
       productLabel: "Core product",
       productValue: "Orion AI",
       discoveryTitle: "User needs and validation",
@@ -427,7 +422,6 @@ const translations = {
       mailClosing: "Thank you. I look forward to speaking with you.",
     },
     footer: {
-      company: "Petrichor Consulting Co., Ltd. · Unified Business No. 00230169",
       product: "Orion EEG Fragrance Research Platform",
       summary: "Research and product evaluation only. Not for medical diagnosis.",
     },
