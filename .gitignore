@@ -32,3 +32,7 @@
 /assets/orion-hero.*
 /assets/orion-report-pdf.*
 /assets/orion-report-screen-en.*
+
+# Retired technical preview assets (kept locally for reference)
+/assets/app-preview-*.webp
+/assets/orion-sensory-hero.webp

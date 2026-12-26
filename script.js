@@ -4,9 +4,9 @@ const SHOW_DEMO_BOOKING = 0;
 const translations = {
   zh: {
     meta: {
-      title: "Orion | EEG 香氛研究平台",
+      title: "Orion AI｜香氣與腦波的感官體驗",
       description:
-        "Orion 以 EEG 量化香氣反應，協助團隊建立可比較、可交付的嗅覺測試流程。",
+        "戴上輕巧頭帶，跟著引導感受不同香氣。Orion 記錄當下的腦波反應，讓你多一個認識感受的角度，留下一份可以回看的體驗紀錄。",
     },
     aria: {
       home: "Orion 首頁",
@@ -15,151 +15,77 @@ const translations = {
       openMenu: "開啟選單",
       closeMenu: "關閉選單",
       language: "語言切換",
-      highlights: "平台重點",
-      commercialFraming: "商業定位",
-      productScene: "Orion 產品情境",
-      productEvidence: "Orion 證據展示情境",
-      kitVisual: "Orion 研究套組視覺",
-      sleepSeries: "六款實際測試香氣樣本",
-      analytics: "動態 EEG 分析預覽",
       demoIntents: "預約目的",
       leadForm: "Orion 展示預約表單",
-      labInfo: "團隊資訊",
+      enlargeReport: "放大查看體驗紀錄範例",
+      closeReport: "關閉體驗紀錄",
     },
     nav: {
-      product: "產品",
-      workflow: "流程",
-      science: "信任",
-      useCases: "對象",
-      team: "團隊",
+      workflow: "體驗方式",
+      report: "體驗紀錄",
+      questions: "常見問題",
+      skip: "跳至主要內容",
     },
     cta: {
       demo: "預約展示",
-      workflow: "查看測試流程",
-      contact: "聯絡我們",
-      bookTest: "預約測試體驗",
+      workflow: "探索體驗方式",
+      report: "查看紀錄範例",
+      enlargeReport: "放大查看紀錄",
     },
     hero: {
-      title: "用腦波，讓香氣反應被看見。",
+      kicker: "香氣 × 腦波體驗",
+      title: "Orion AI",
+      tagline: "從一縷香氣，\n多認識自己一點。",
       body:
-        "Orion 整合腦波 EEG、六款香氣樣本與 Android 測試流程，將嗅聞體驗轉成可比較、可交付的研究結果。",
-    },
-    proof: {
-      device: "硬體與香氣套組完整",
-      protocol: "個人基準對照流程",
-      kit: "可現場展示與試測",
-      cloud: "資料與報告可累積",
-    },
-    problem: {
-      kicker: "產品價值",
-      title: "把感受，變成可以討論的資料。",
-      body:
-        "香氣效果常難以被說清楚。Orion 用現場測試、腦波指標與報告輸出，讓產品展示更容易進入試測與合作。",
-      point1Title: "現場完成",
-      point1Body: "受測者依照 Android 流程完成基準、嗅聞與休息。",
-      point2Title: "六款香氣比較",
-      point2Body: "同一流程比較六款香氣，形成推薦方向。",
-      point3Title: "腦波指標",
-      point3Body: "SRI 對照個人基準，呈現香氣反應。",
-      point4Title: "報告可交付",
-      point4Body: "PDF 與雲端紀錄讓會後討論有共同依據。",
+        "戴上頭帶，跟著引導感受香氣。\n用腦波紀錄，回看當下的反應。",
     },
     thesis: {
-      kicker: "結果報告",
-      title: "測試結束後，得到一份可交付報告。",
+      kicker: "把體驗留下來",
+      title: "體驗之後，留下什麼？",
       body:
-        "結果包含分數、香氣建議與紀錄，可支援試測、研究與導入評估。",
-      point1: "即時報告：測試後生成可閱讀結果",
-      point2: "基準比較：每次結果回到個人基準",
-      point3: "長期累積：紀錄形成資料資產",
-      visualLabel: "報告範例",
-      visualValue: "從測試結果到 PDF 報告",
+        "體驗紀錄整理當下的腦波變化，讓你回看不同香氣的反應，和自己的感受一起理解。",
+      point1: "回看體驗當下的變化",
+      point2: "比較不同香氣的反應",
+      point3: "留存一份完整體驗報告",
+      previewLabel: "一份可以留存的體驗紀錄",
+      example: "畫面為模擬資料示意，非實際體驗結果。",
+      caption: "Orion 體驗紀錄範例",
+      dialogTitle: "體驗紀錄範例",
     },
     workflow: {
-      title: "四步完成測試。",
-      body: "連接、測試、評分、同步；每一步都能在展示現場驗證。",
+      kicker: "認識 Orion",
+      title: "三步開始，體驗香氣。",
+      body: "不需要懂腦波。跟著現場人員與畫面引導，感受香氣，回看自己的體驗。",
+      caption: "輕巧配戴，讓注意力回到當下。",
     },
     step1: {
-      title: "連接腦波設備",
-      body: "透過藍牙建立 EEG 資料串流。",
+      title: "戴上頭帶",
+      body: "由現場人員協助配戴，跟著畫面完成準備。",
     },
     step2: {
-      title: "執行香氣測試",
-      body: "依畫面與語音完成嗅聞節奏。",
+      title: "感受香氣",
+      body: "依照畫面與語音引導，依序嗅聞與休息。",
     },
     step3: {
-      title: "裝置端評分",
-      body: "擷取頻帶特徵並計算 SRI。",
-    },
-    step4: {
-      title: "同步雲端",
-      body: "同步測試紀錄，方便後續檢視。",
-    },
-    metric: {
-      sri: "SRI 分數",
-      calm: "平靜、放鬆",
-      uploaded: "紀錄已上傳",
-    },
-    science: {
-      kicker: "信任與科學",
-      title: "可信、可重複、可回溯。",
-      body:
-        "Orion 以個人無香氣基準作比較，將 EEG 特徵轉成研究與產品評估用指標；不作醫療診斷。",
-      point1: "個人基準：每次香氣試驗都有對照。",
-      point2: "一致流程：準備、嗅聞、休息與評分固定。",
-      point3: "友善體驗：平靜、低壓的測試引導。",
-      point4: "紀錄保存：品質狀態與結果可追蹤。",
-    },
-    panel: {
-      overview: "測試總覽",
-      trial: "第 3 / 6 段",
-    },
-    useCases: {
-      kicker: "適用對象",
-      title: "為研發、試測與展示設計。",
-      body: "適合配方比較、研究紀錄、場域體驗與合作導入。",
-      brandTitle: "香氛品牌",
-      brandBody: "比較配方、濃度與體驗情境。",
-      labTitle: "研究實驗室",
-      labBody: "建立可回溯的嗅覺測試紀錄。",
-      wellnessTitle: "身心健康與診所場域",
-      wellnessBody: "以友善流程展示香氣與放鬆研究。",
-      partnerTitle: "產品與通路團隊",
-      partnerBody: "評估導入情境與合作節奏。",
-    },
-    kit: {
-      kicker: "Orion 研究套組",
-      title: "香氣樣本、測試流程、報告輸出整合在一起。",
-      body: "一套工具支援現場展示、試行導入與研究討論。",
-      item1: "整合腦波 EEG",
-      item2: "實際測試香氣樣本（6）",
-      item3: "Android 系統與嵌入式架構",
-      item4: "測試結果、PDF 報告與雲端資料存儲",
-    },
-    aromas: {
-      frankincense: "C000",
-      vetiver: "C001",
-      sage: "C002",
-      ylang: "C003",
-      orange: "C004",
-      lavender: "C005",
+      title: "回看體驗",
+      body: "看看不同香氣的反應紀錄，也保留自己的感受。",
     },
     team: {
       kicker: "關於團隊",
-      title: "從腦波訊號到報告，整合成一套完整系統。",
+      title: "Orion AI Lab",
       body:
-        "Orion AI Lab 以真實使用需求為起點，整合 Android、嵌入式架構、設備資料串流、演算法驗證與場域測試，完成從腦波擷取到報告交付的一體化產品流程。",
-      leadershipBody:
-        "Orion 由具美國知名外商經驗的資深工程師與技術主管，攜手投資專業人士、商業拓展主管、區域商業總監及財務分析總監共同打造，兼顧系統架構、使用體驗與商業落地。",
-      labLabel: "研發團隊",
-      productLabel: "核心產品",
-      productValue: "Orion AI",
-      discoveryTitle: "需求研究與產品驗證",
-      discoveryBody: "從使用情境、測試流程到功能驗證，讓每次產品迭代回到真實需求。",
-      integrationTitle: "程式與軟硬體整合",
-      integrationBody: "整合腦波 EEG、Android 應用、嵌入式架構與設備資料串流。",
-      iterationTitle: "產品成熟與場域導入",
-      iterationBody: "以實際測試持續改善連線、操作、資料與報告品質。",
+        "Orion AI Lab 由跨領域的夥伴共同打造，持續打磨配戴、引導與紀錄的每個細節，讓香氣體驗清楚、自然。",
+      partner: "關於產品與體驗，歡迎洽詢我們的合作夥伴。",
+    },
+    faq: {
+      kicker: "開始之前",
+      title: "關於體驗，你可能想知道。",
+      q1: "需要懂腦波，才能體驗嗎？",
+      a1: "不需要。現場人員會協助準備，再跟著畫面與語音引導，感受香氣即可。",
+      q2: "這份紀錄能告訴我什麼？",
+      a2: "它呈現當次體驗中，不同香氣相對於起始狀態的腦波反應，提供感受之外的參考，不代表喜好、療效或最適合你的香氣。",
+      q3: "這是醫療檢測嗎？",
+      a3: "不是。Orion 用於研究與產品體驗評估，不作為醫療診斷或治療依據。",
     },
     contact: {
       kicker: "預約展示",
@@ -206,23 +132,22 @@ const translations = {
       mailClosing: "謝謝，期待與你們聯絡。",
     },
     footer: {
-      product: "Orion EEG 香氛研究平台",
+      product: "香氣，感受，多一點了解。",
       summary: "僅用於研究與產品評估，不作為醫療診斷工具。",
     },
     alt: {
-      hero: "腦波 EEG 頭帶與 Orion 測試介面的產品展示情境",
-      eegDevice: "腦波 EEG 頭帶",
-      appScreenshot: "Orion Android 應用程式顯示即時腦波監測畫面",
-      reportScreen: "Orion Android 應用程式顯示神經芳療分析報告",
-      reportPdf: "Orion PDF 神經芳療腦波分析報告",
-      kit: "Orion 研究套組，包含腦波 EEG 頭帶、六款香氣樣本、平板分析畫面與擴香瓶",
+      hero: "Orion 香氣體驗產品情境，包含頭帶、香氣組與平板",
+      eegDevice: "輕巧的腦波頭帶",
+      reportScreen: "Orion 體驗紀錄完整範例，使用模擬資料",
+      reportPreview: "Orion 體驗紀錄摘要範例，使用模擬資料",
+      kit: "香氣體驗套組，包含頭帶、香氣組與平板",
     },
   },
   en: {
     meta: {
-      title: "Orion | EEG Fragrance Research Platform",
+      title: "Orion AI | A New Way to Experience Scent",
       description:
-        "Orion quantifies fragrance response with EEG and helps teams build comparable, deliverable olfactory testing workflows.",
+        "Explore scents with a lightweight headband and gentle guidance. Orion records your brainwave responses, creating a personal experience record to revisit.",
     },
     aria: {
       home: "Orion home",
@@ -231,151 +156,77 @@ const translations = {
       openMenu: "Open menu",
       closeMenu: "Close menu",
       language: "Language switch",
-      highlights: "Platform highlights",
-      commercialFraming: "Commercial framing",
-      productScene: "Orion product scene",
-      productEvidence: "Orion evidence scene",
-      kitVisual: "Orion research kit visual",
-      sleepSeries: "Six real aroma test samples",
-      analytics: "Animated EEG analytics preview",
-      demoIntents: "Demo intents",
+      demoIntents: "Reason for booking",
       leadForm: "Orion demo request form",
-      labInfo: "Team information",
+      enlargeReport: "Enlarge the sample experience record",
+      closeReport: "Close experience record",
     },
     nav: {
-      product: "Product",
-      workflow: "Workflow",
-      science: "Trust",
-      useCases: "Use cases",
-      team: "Team",
+      workflow: "The experience",
+      report: "Your record",
+      questions: "Questions",
+      skip: "Skip to main content",
     },
     cta: {
-      demo: "Book a research demo",
-      workflow: "See test workflow",
-      contact: "Contact us",
-      bookTest: "Book a test session",
+      demo: "Book a demo",
+      workflow: "Explore the experience",
+      report: "View a sample record.",
+      enlargeReport: "Enlarge the record.",
     },
     hero: {
-      title: "Make fragrance response visible through EEG.",
+      kicker: "Scent meets brainwaves",
+      title: "Orion AI",
+      tagline: "Discover scent.\nNotice your response.",
       body:
-        "Orion combines EEG, six aroma samples, and Android-guided testing to turn scent experience into comparable, deliverable research results.",
-    },
-    proof: {
-      device: "Complete hardware and aroma kit",
-      protocol: "Baseline-controlled workflow",
-      kit: "Ready for live demos and tests",
-      cloud: "Data and reports can accumulate",
-    },
-    problem: {
-      kicker: "Product value",
-      title: "Turn feeling into data teams can discuss.",
-      body:
-        "Fragrance effects are hard to explain clearly. Orion uses on-site testing, EEG indicators, and report output to move demos toward trials and partnerships.",
-      point1Title: "Run on site",
-      point1Body: "Participants complete baseline, exposure, and rest in the Android flow.",
-      point2Title: "Compare six aromas",
-      point2Body: "One flow compares six scents and forms recommendation direction.",
-      point3Title: "EEG indicators",
-      point3Body: "SRI compares each response with a personal baseline.",
-      point4Title: "Deliver the report",
-      point4Body: "PDF and cloud records give follow-up discussions a shared reference.",
+        "Wear the headband. Explore scents.\nRevisit your brainwave responses.",
     },
     thesis: {
-      kicker: "Result report",
-      title: "After a session, teams receive a deliverable report.",
+      kicker: "A moment to revisit",
+      title: "What can you take away?",
       body:
-        "Results include scores, aroma recommendations, and records for trials, research, and adoption review.",
-      point1: "Immediate report: readable output after testing",
-      point2: "Baseline comparison: each result returns to the individual",
-      point3: "Long-term records: sessions become a data asset",
-      visualLabel: "Report sample",
-      visualValue: "From session result to PDF report",
+        "Your record brings together brainwave changes during the experience, so you can revisit responses to different scents alongside your own impressions.",
+      point1: "Look back at changes during your experience",
+      point2: "Compare responses to different scents",
+      point3: "Keep a complete report of your experience",
+      previewLabel: "A record to keep.",
+      example: "Illustration with simulated data, not actual experience results.",
+      caption: "Sample Orion experience record",
+      dialogTitle: "Sample experience record",
     },
     workflow: {
-      title: "Complete a test in four steps.",
-      body: "Connect, test, score, and sync. Each step can be verified during the demo.",
+      kicker: "Meet Orion",
+      title: "Three steps to experience Orion.",
+      body: "No brainwave knowledge needed. Follow the on-site team and screen guidance, explore scents, and look back on your experience.",
+      caption: "A lightweight fit, so you can focus on the moment.",
     },
     step1: {
-      title: "Connect EEG",
-      body: "Establish a Bluetooth EEG data stream.",
+      title: "Put on the headband",
+      body: "Our on-site team will help you put it on. Follow the screen to get ready.",
     },
     step2: {
-      title: "Guided fragrance trials",
-      body: "Guide the participant through the scent rhythm.",
+      title: "Explore the scents",
+      body: "Follow the screen and voice guidance, with a pause to rest between scents.",
     },
     step3: {
-      title: "On-device scoring",
-      body: "Extract band features and compute SRI.",
-    },
-    step4: {
-      title: "Cloud sync",
-      body: "Sync session records for later review.",
-    },
-    metric: {
-      sri: "SRI score",
-      calm: "Calm and relaxed",
-      uploaded: "Session uploaded",
-    },
-    science: {
-      kicker: "Trust & science",
-      title: "Credible, repeatable, and reviewable.",
-      body:
-        "Orion compares each scent response with a personal no-fragrance baseline and translates EEG features into indicators for research and product evaluation, not medical diagnosis.",
-      point1: "Personal baseline: every scent trial has a control.",
-      point2: "Consistent flow: ready, smell, rest, and scoring stay fixed.",
-      point3: "Participant-friendly: calm, low-pressure guidance.",
-      point4: "Traceable records: quality status and results are preserved.",
-    },
-    panel: {
-      overview: "Session overview",
-      trial: "Trial 3 / 6",
-    },
-    useCases: {
-      kicker: "Built for",
-      title: "Designed for R&D, trials, and demos.",
-      body: "Use Orion for formula comparison, research records, field experience, and adoption discussions.",
-      brandTitle: "Fragrance brands",
-      brandBody: "Compare formulas, concentrations, and contexts.",
-      labTitle: "Research labs",
-      labBody: "Preserve reviewable olfactory test records.",
-      wellnessTitle: "Wellness and clinic settings",
-      wellnessBody: "Show fragrance and relaxation research in a friendly flow.",
-      partnerTitle: "Product and channel teams",
-      partnerBody: "Evaluate settings, experience design, and partnership rhythm.",
-    },
-    kit: {
-      kicker: "The Orion research kit",
-      title: "Aroma samples, testing flow, and report output in one kit.",
-      body: "One tool supports live demos, pilot trials, and research conversations.",
-      item1: "EEG",
-      item2: "Real aroma test samples (6)",
-      item3: "Android system with embedded architecture",
-      item4: "Session results, PDF reports, and cloud data storage",
-    },
-    aromas: {
-      frankincense: "C000",
-      vetiver: "C001",
-      sage: "C002",
-      ylang: "C003",
-      orange: "C004",
-      lavender: "C005",
+      title: "Look back on your experience",
+      body: "Review your responses to different scents, alongside your own impressions.",
     },
     team: {
-      kicker: "About the team",
-      title: "From EEG signal to report, built as one integrated system.",
+      kicker: "The team.",
+      title: "Orion AI Lab",
       body:
-        "Orion AI Lab integrates Android, embedded systems, device data streaming, algorithm validation, and field testing into one stable flow from EEG capture to report delivery.",
-      leadershipBody:
-        "Orion is built by senior engineers and technology leaders with experience at leading U.S. multinationals, together with investment professionals, business development leaders, regional commercial directors, and financial analysis directors. The result is a system shaped for technical integrity, user experience, and commercial adoption.",
-      labLabel: "Research and development team",
-      productLabel: "Core product",
-      productValue: "Orion AI",
-      discoveryTitle: "User needs and validation",
-      discoveryBody: "Translate real usage contexts and test workflows into verified product requirements.",
-      integrationTitle: "Hardware-software integration",
-      integrationBody: "Integrate EEG, the Android application, embedded architecture, and device data streaming.",
-      iterationTitle: "Product maturity and adoption",
-      iterationBody: "Use real testing to improve connectivity, operation, data quality, and report delivery.",
+        "Orion AI Lab brings together a multidisciplinary team to refine every detail, from fit and guidance to records you can revisit.",
+      partner: "For product and experience enquiries, speak with an Orion partner.",
+    },
+    faq: {
+      kicker: "Before you begin.",
+      title: "A few things to know.",
+      q1: "Do I need to understand brainwaves to take part?",
+      a1: "No. Our on-site team will help you get ready. Then just follow the screen and voice guidance as you explore the scents.",
+      q2: "What can this record tell me?",
+      a2: "It shows your brainwave responses to different scents during that experience, compared with your starting state. It offers another perspective alongside your impressions, not a measure of preference, health benefits, or which scent suits you best.",
+      q3: "Is this a medical test?",
+      a3: "No. Orion is for research and product experience evaluation, not for medical diagnosis or treatment decisions.",
     },
     contact: {
       kicker: "Book a demo",
@@ -422,16 +273,15 @@ const translations = {
       mailClosing: "Thank you. I look forward to speaking with you.",
     },
     footer: {
-      product: "Orion EEG Fragrance Research Platform",
+      product: "Scent. Senses. A little more understanding.",
       summary: "Research and product evaluation only. Not for medical diagnosis.",
     },
     alt: {
-      hero: "EEG headband and Orion test interface in a product scene",
-      eegDevice: "EEG headband",
-      appScreenshot: "Orion Android app showing a live EEG monitor",
-      reportScreen: "Orion Android app showing a completed neuro-aroma analysis report",
-      reportPdf: "Orion PDF neuro-aroma EEG analysis report",
-      kit: "Orion research kit with EEG headband, six aroma samples, tablet analytics, and atomizer",
+      hero: "Orion scent experience setup with a headband, scent set, and tablet",
+      eegDevice: "Lightweight brainwave headband",
+      reportScreen: "Complete sample Orion experience record with simulated data",
+      reportPreview: "Sample Orion experience record overview with simulated data",
+      kit: "Scent experience kit with a headband, scent set, and tablet",
     },
   },
 };
@@ -448,6 +298,9 @@ const getValue = (language, key) =>
   key.split(".").reduce((value, part) => (value ? value[part] : undefined), translations[language]);
 
 const getCurrentLanguage = () => (document.documentElement.lang === "en" ? "en" : "zh");
+
+const getLanguageFromUrl = () =>
+  new URL(window.location.href).searchParams.get("lang") === "en" ? "en" : "zh";
 
 const applyDemoBookingVisibility = () => {
   const isVisible = SHOW_DEMO_BOOKING === 1;
@@ -515,7 +368,7 @@ const updateMenuLabel = () => {
 };
 
 const applyLanguage = (language) => {
-  const nextLanguage = translations[language] ? language : "zh";
+  const nextLanguage = language === "en" ? "en" : "zh";
   document.documentElement.lang = nextLanguage === "zh" ? "zh-Hant" : "en";
 
   document.querySelectorAll("[data-i18n]").forEach((element) => {
@@ -530,6 +383,36 @@ const applyLanguage = (language) => {
       if (attribute && value !== undefined) element.setAttribute(attribute, value);
     });
   });
+
+  document.querySelectorAll("[data-localized-image]").forEach((picture) => {
+    picture.querySelectorAll("source").forEach((source) => {
+      const srcset = source.getAttribute(`data-${nextLanguage}-srcset`);
+      if (srcset) source.setAttribute("srcset", srcset);
+    });
+    const image = picture.matches("img") ? picture : picture.querySelector("img");
+    if (!image) return;
+    const src = image.getAttribute(`data-${nextLanguage}-src`);
+    const srcset = image.getAttribute(`data-${nextLanguage}-srcset`);
+    if (src) image.setAttribute("src", src);
+    if (srcset) image.setAttribute("srcset", srcset);
+    ["width", "height"].forEach((dimension) => {
+      const value = image.getAttribute(`data-${nextLanguage}-${dimension}`);
+      if (value) image.setAttribute(dimension, value);
+    });
+    if (src && picture.dataset.localizedImage === "report-detail") {
+      document.querySelectorAll("a[data-report-open]").forEach((link) => {
+        link.setAttribute("href", src);
+      });
+    }
+  });
+
+  const canonicalUrl = new URL("https://orion.petrichor.tw/");
+  canonicalUrl.searchParams.set("lang", nextLanguage);
+  document.querySelector('link[rel="canonical"]')?.setAttribute("href", canonicalUrl.href);
+  document.querySelector('meta[property="og:url"]')?.setAttribute("content", canonicalUrl.href);
+  document
+    .querySelector('meta[property="og:locale"]')
+    ?.setAttribute("content", nextLanguage === "zh" ? "zh_TW" : "en_US");
 
   document.querySelectorAll("[data-contact-link]").forEach((link) => {
     link.href = `mailto:${DEMO_EMAIL}`;
@@ -553,8 +436,16 @@ window.addEventListener("scroll", setHeaderState, { passive: true });
 setHeaderState();
 
 languageButtons.forEach((button) => {
-  button.addEventListener("click", () => applyLanguage(button.dataset.langOption));
+  button.addEventListener("click", () => {
+    const language = button.dataset.langOption === "en" ? "en" : "zh";
+    const url = new URL(window.location.href);
+    url.searchParams.set("lang", language);
+    if (url.href !== window.location.href) window.history.pushState(window.history.state, "", url);
+    applyLanguage(language);
+  });
 });
+
+window.addEventListener("popstate", () => applyLanguage(getLanguageFromUrl()));
 
 if (SHOW_DEMO_BOOKING === 1 && leadForm) {
   leadForm.addEventListener("submit", (event) => {
@@ -567,155 +458,81 @@ if (SHOW_DEMO_BOOKING === 1 && leadForm) {
 }
 
 if (menuButton && mobileNav) {
-  menuButton.addEventListener("click", () => {
-    const isOpen = menuButton.getAttribute("aria-expanded") === "true";
-    menuButton.setAttribute("aria-expanded", String(!isOpen));
-    mobileNav.classList.toggle("is-open", !isOpen);
-    document.body.classList.toggle("menu-open", !isOpen);
+  const mobileMenuQuery = window.matchMedia("(max-width: 980px)");
+  const setMenuOpen = (isOpen, restoreFocus = false) => {
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+    mobileNav.classList.toggle("is-open", isOpen);
+    document.body.classList.toggle("menu-open", isOpen);
     updateMenuLabel();
-  });
-
-  mobileNav.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-      menuButton.setAttribute("aria-expanded", "false");
-      mobileNav.classList.remove("is-open");
-      document.body.classList.remove("menu-open");
-      updateMenuLabel();
-    });
-  });
-}
-
-const dashboardObserver = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add("is-visible");
-      runCounters(entry.target);
-      dashboardObserver.unobserve(entry.target);
-    });
-  },
-  { threshold: 0.18, rootMargin: "0px 0px -8% 0px" },
-);
-
-document.querySelectorAll(".dashboard-panel").forEach((element) => {
-  dashboardObserver.observe(element);
-});
-
-const steps = Array.from(document.querySelectorAll(".step"));
-let activeStep = 0;
-
-const rotateStep = () => {
-  if (steps.length === 0) return;
-  steps.forEach((step, index) => {
-    step.classList.toggle("is-active", index === activeStep);
-  });
-  activeStep = (activeStep + 1) % steps.length;
-};
-
-rotateStep();
-window.setInterval(rotateStep, 2200);
-
-function runCounters(scope) {
-  scope.querySelectorAll("[data-counter]").forEach((counter) => {
-    if (counter.dataset.done === "true") return;
-    counter.dataset.done = "true";
-    const target = Number(counter.dataset.target || "0");
-    const start = performance.now();
-    const duration = 980;
-
-    const tick = (now) => {
-      const progress = Math.min((now - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      counter.textContent = String(Math.round(target * eased));
-      if (progress < 1) requestAnimationFrame(tick);
-    };
-
-    requestAnimationFrame(tick);
-  });
-}
-
-function createCanvasRenderer(canvas, renderFrame) {
-  if (!canvas) return;
-  const ctx = canvas.getContext("2d");
-  if (!ctx) return;
-
-  const dpr = Math.min(window.devicePixelRatio || 1, 2);
-  let width = 0;
-  let height = 0;
-  let reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  const resize = () => {
-    const rect = canvas.getBoundingClientRect();
-    width = Math.max(1, Math.floor(rect.width));
-    height = Math.max(1, Math.floor(rect.height));
-    canvas.width = Math.floor(width * dpr);
-    canvas.height = Math.floor(height * dpr);
-    canvas.style.width = `${width}px`;
-    canvas.style.height = `${height}px`;
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    if (restoreFocus) menuButton.focus();
   };
 
-  const frame = (time) => {
-    renderFrame(ctx, width, height, reducedMotion ? 0 : time);
-    if (!reducedMotion) requestAnimationFrame(frame);
-  };
-
-  resize();
-  window.addEventListener("resize", resize, { passive: true });
-
-  const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
-  motionQuery.addEventListener?.("change", (event) => {
-    reducedMotion = event.matches;
-    if (!reducedMotion) requestAnimationFrame(frame);
+  menuButton.addEventListener("click", () => {
+    setMenuOpen(mobileMenuQuery.matches && menuButton.getAttribute("aria-expanded") !== "true");
   });
 
-  requestAnimationFrame(frame);
-}
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || menuButton.getAttribute("aria-expanded") !== "true") return;
+    event.preventDefault();
+    setMenuOpen(false, true);
+  });
 
-createCanvasRenderer(document.querySelector("[data-wave-canvas]"), (ctx, width, height, time) => {
-  ctx.clearRect(0, 0, width, height);
-  const yBase = height * 0.5;
-  const amplitude = Math.max(18, height * 0.034);
-  const phase = time * 0.0007;
+  document.addEventListener("click", (event) => {
+    if (menuButton.contains(event.target) || mobileNav.contains(event.target)) return;
+    setMenuOpen(false, mobileNav.contains(document.activeElement));
+  });
 
-  for (let layer = 0; layer < 3; layer += 1) {
-    ctx.beginPath();
-    for (let x = -20; x <= width + 20; x += 8) {
-      const wave =
-        Math.sin(x * 0.012 + phase + layer * 0.92) * amplitude +
-        Math.sin(x * 0.026 - phase * 1.8) * (amplitude * 0.38);
-      const y = yBase + wave + layer * 18;
-      if (x === -20) ctx.moveTo(x, y);
-      else ctx.lineTo(x, y);
+  document.addEventListener("focusin", (event) => {
+    if (menuButton.contains(event.target) || mobileNav.contains(event.target)) return;
+    if (menuButton.getAttribute("aria-expanded") === "true") setMenuOpen(false);
+  });
+
+  mobileNav.addEventListener("click", (event) => {
+    if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest("a[href]");
+    if (!link) return;
+    setMenuOpen(false);
+
+    const url = new URL(link.href, window.location.href);
+    const currentUrl = new URL(window.location.href);
+    if (url.origin !== currentUrl.origin || url.pathname !== currentUrl.pathname || url.search !== currentUrl.search || !url.hash) return;
+    const target = document.getElementById(decodeURIComponent(url.hash.slice(1)));
+    if (!target) return;
+    if (!target.hasAttribute("tabindex")) {
+      target.setAttribute("tabindex", "-1");
+      target.addEventListener("blur", () => target.removeAttribute("tabindex"), { once: true });
     }
-    ctx.strokeStyle = `rgba(13, 90, 81, ${0.11 - layer * 0.024})`;
-    ctx.lineWidth = 2 - layer * 0.35;
-    ctx.stroke();
-  }
-});
+    target.focus({ preventScroll: true });
+  });
 
-if (SHOW_DEMO_BOOKING === 1) {
-  createCanvasRenderer(document.querySelector("[data-particle-canvas]"), (ctx, width, height, time) => {
-    ctx.clearRect(0, 0, width, height);
-    const t = time * 0.0005;
-    const rows = 18;
-    const cols = Math.ceil(width / 30);
+  mobileMenuQuery.addEventListener("change", () => setMenuOpen(false));
+  setMenuOpen(false);
+  document.documentElement.classList.add("js-ready");
+}
 
-    for (let row = 0; row < rows; row += 1) {
-      for (let col = 0; col < cols; col += 1) {
-        const x = col * 30 + (row % 2) * 15;
-        const wave = Math.sin(col * 0.42 + row * 0.36 + t) * 26;
-        const y = height * 0.58 + row * 18 + wave - col * 1.4;
-        if (y < height * 0.32 || y > height + 20) continue;
-        const alpha = 0.08 + row * 0.011;
-        ctx.beginPath();
-        ctx.arc(x, y, 1.6, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(157, 216, 189, ${alpha})`;
-        ctx.fill();
-      }
+const reportDialog = document.querySelector("[data-report-dialog]");
+
+if (reportDialog && typeof reportDialog.showModal === "function" && typeof reportDialog.close === "function") {
+  document.querySelectorAll("[data-report-open]").forEach((trigger) => {
+    trigger.addEventListener("click", (event) => {
+      if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (!reportDialog.open) reportDialog.showModal();
+    });
+  });
+
+  reportDialog.querySelectorAll("[data-report-close]").forEach((button) => {
+    button.addEventListener("click", () => reportDialog.close());
+  });
+
+  reportDialog.addEventListener("click", (event) => {
+    if (event.target !== reportDialog) return;
+    const rect = reportDialog.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) {
+      reportDialog.close();
     }
   });
 }
 
 applyDemoBookingVisibility();
-applyLanguage("zh");
+applyLanguage(getLanguageFromUrl());
