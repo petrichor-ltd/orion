@@ -39,3 +39,10 @@
 # Retired technical preview assets (kept locally for reference)
 /assets/app-preview-*.webp
 /assets/orion-sensory-hero.webp
+
+# Retired official headband photos and unverified pre-release screen captures (local references only)
+/assets/eeg-headband-cutout.*
+/assets/orion-app-screenshot.*
+/assets/orion-report-screen.*
+/assets/report-preview-*.webp
+/assets/report-detail-*.webp

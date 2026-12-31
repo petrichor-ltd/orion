@@ -1,173 +1,43 @@
 <!doctype html>
 <html lang="zh-Hant">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="戴上輕巧頭帶，跟著引導感受不同香氣。Orion 記錄當下的腦波反應，讓你多一個認識感受的角度，留下一份可以回看的體驗紀錄。" data-i18n-attr="content:meta.description" />
-    <meta name="theme-color" content="#fcfdfb" />
-    <title data-i18n="meta.title">Orion AI｜香氣與腦波的感官體驗</title>
-    <link rel="canonical" href="https://orion.petrichors.xyz/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Orion AI Lab" />
-    <meta property="og:url" content="https://orion.petrichors.xyz/" />
-    <meta property="og:locale" content="zh_TW" />
-    <meta property="og:title" content="Orion AI｜香氣與腦波的感官體驗" data-i18n-attr="content:meta.title" />
-    <meta property="og:description" content="戴上輕巧頭帶，跟著引導感受不同香氣。Orion 記錄當下的腦波反應，讓你多一個認識感受的角度，留下一份可以回看的體驗紀錄。" data-i18n-attr="content:meta.description" />
-    <meta property="og:image" content="https://orion.petrichors.xyz/assets/orion-sensory-wide.webp" />
-    <meta property="og:image:width" content="1774" />
-    <meta property="og:image:height" content="887" />
-    <meta property="og:image:alt" content="Orion 香氣體驗產品情境，包含頭帶、香氣組與平板" data-i18n-attr="content:alt.hero" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Orion AI｜香氣與腦波的感官體驗" data-i18n-attr="content:meta.title" />
-    <meta name="twitter:description" content="戴上輕巧頭帶，跟著引導感受不同香氣。Orion 記錄當下的腦波反應，讓你多一個認識感受的角度，留下一份可以回看的體驗紀錄。" data-i18n-attr="content:meta.description" />
-    <meta name="twitter:image" content="https://orion.petrichors.xyz/assets/orion-sensory-wide.webp" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='12' fill='none' stroke='%230f5b52' stroke-width='3'/%3E%3Cpath d='M20 4v8M20 28v8M4 20h8M28 20h8' stroke='%230f5b52' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M30 10 35 5' stroke='%23b36048' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
-    <link rel="preload" as="image" href="assets/orion-sensory-wide.webp" type="image/webp" media="(min-width: 760px), (orientation: landscape)" />
-    <link rel="preload" as="image" href="assets/orion-sensory-mobile.webp" type="image/webp" media="(max-width: 759px) and (orientation: portrait)" />
-    <link rel="stylesheet" href="styles.css?v=20261226-continuous" />
-  </head>
-  <body>
-    <a class="skip-link" href="#main-content" data-i18n="nav.skip">跳至主要內容</a>
-    <header class="site-header" data-header>
-      <a class="brand" href="#top" aria-label="Orion 首頁" data-i18n-attr="aria-label:aria.home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13" /><path d="M20 4v7M20 29v7M4 20h7M29 20h7" /><path d="M29.2 10.8 34 6M6 34l4.8-4.8" /></svg>
-        </span>
-        <span>Orion</span>
-      </a>
-      <nav class="desktop-nav" aria-label="主要導覽" data-i18n-attr="aria-label:aria.primaryNav">
-        <a href="#workflow" data-i18n="nav.workflow">體驗方式</a>
-        <a href="#report" data-i18n="nav.report">體驗紀錄</a>
-        <a href="#questions" data-i18n="nav.questions">常見問題</a>
-      </nav>
-      <div class="header-actions">
-        <div class="language-switch" aria-label="語言切換" data-i18n-attr="aria-label:aria.language">
-          <button type="button" class="is-active" data-lang-option="zh">繁中</button>
-          <button type="button" data-lang-option="en">EN</button>
-        </div>
-        <a class="header-cta" href="#contact" data-demo-booking hidden><span data-i18n="cta.demo">預約展示</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M11 6l4 4-4 4" /></svg></a>
-        <button class="menu-button" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="mobile-navigation" data-menu-button data-i18n-attr="aria-label:aria.openMenu"><span></span><span></span></button>
-      </div>
-    </header>
-    <nav class="mobile-nav" id="mobile-navigation" aria-label="行動版導覽" data-mobile-nav data-i18n-attr="aria-label:aria.mobileNav">
-      <a href="#workflow" data-i18n="nav.workflow">體驗方式</a>
-      <a href="#report" data-i18n="nav.report">體驗紀錄</a>
-      <a href="#questions" data-i18n="nav.questions">常見問題</a>
-    </nav>
-
-    <main id="top">
-      <div id="main-content" tabindex="-1"></div>
-      <section class="hero" aria-labelledby="hero-title">
-        <picture class="hero-scene">
-          <source media="(max-width: 759px) and (orientation: portrait)" srcset="assets/orion-sensory-mobile.webp" type="image/webp" />
-          <img src="assets/orion-sensory-wide.webp" alt="Orion 香氣體驗產品情境，包含頭帶、香氣組與平板" width="1774" height="887" fetchpriority="high" data-i18n-attr="alt:alt.hero" />
-        </picture>
-        <div class="hero-copy">
-          <span class="section-kicker" data-i18n="hero.kicker">香氣 × 腦波體驗</span>
-          <h1 id="hero-title" data-i18n="hero.title">Orion AI</h1>
-          <p class="hero-tagline" data-i18n="hero.tagline">從一縷香氣，
-多認識自己一點。</p>
-          <p class="hero-description" data-i18n="hero.body">戴上頭帶，跟著引導感受香氣。
-用腦波紀錄，回看當下的反應。</p>
-          <div class="hero-actions">
-            <a class="button primary" href="#contact" data-demo-booking hidden><span data-i18n="cta.demo">預約展示</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M11 6l4 4-4 4" /></svg></a>
-            <a class="button primary" href="#workflow"><span data-i18n="cta.workflow">探索體驗方式</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M11 6l4 4-4 4" /></svg></a>
-            <a class="text-link" href="#report" data-i18n="cta.report">查看紀錄範例</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="experience-section" id="workflow">
-        <div class="section-heading">
-          <span class="section-kicker" data-i18n="workflow.kicker">認識 Orion</span>
-          <h2 data-i18n="workflow.title">三步開始，體驗香氣。</h2>
-          <p data-i18n="workflow.body">不需要懂腦波。跟著現場人員與畫面引導，感受香氣，回看自己的體驗。</p>
-        </div>
-        <div class="experience-layout">
-          <ol class="experience-steps">
-            <li><span class="step-number" aria-hidden="true">01</span><div class="step-copy"><h3 data-i18n="step1.title">戴上頭帶</h3><p data-i18n="step1.body">由現場人員協助配戴，跟著畫面完成準備。</p></div></li>
-            <li><span class="step-number" aria-hidden="true">02</span><div class="step-copy"><h3 data-i18n="step2.title">感受香氣</h3><p data-i18n="step2.body">依照畫面與語音引導，依序嗅聞與休息。</p></div></li>
-            <li><span class="step-number" aria-hidden="true">03</span><div class="step-copy"><h3 data-i18n="step3.title">回看體驗</h3><p data-i18n="step3.body">看看不同香氣的反應紀錄，也保留自己的感受。</p></div></li>
-          </ol>
-          <figure class="experience-photo">
-            <picture><source srcset="assets/eeg-headband-cutout.webp" type="image/webp" /><img src="assets/eeg-headband-cutout.png" alt="輕巧的腦波頭帶" width="818" height="315" loading="lazy" data-i18n-attr="alt:alt.eegDevice" /></picture>
-            <figcaption data-i18n="workflow.caption">輕巧配戴，讓注意力回到當下。</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="report-section" id="report">
-        <div class="report-layout">
-          <div class="report-copy">
-            <span class="section-kicker" data-i18n="thesis.kicker">把體驗留下來</span>
-            <h2 data-i18n="thesis.title">體驗之後，留下什麼？</h2>
-            <p data-i18n="thesis.body">體驗紀錄整理當下的腦波變化，讓你回看不同香氣的反應，和自己的感受一起理解。</p>
-            <ul class="report-points"><li data-i18n="thesis.point1">回看體驗當下的變化</li><li data-i18n="thesis.point2">比較不同香氣的反應</li><li data-i18n="thesis.point3">留存一份完整體驗報告</li></ul>
-            <a class="text-link record-link" href="assets/report-detail-zh.webp" data-report-open aria-label="放大查看體驗紀錄範例" data-i18n-attr="aria-label:aria.enlargeReport"><span data-i18n="cta.report">查看紀錄範例</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M11 6l4 4-4 4" /></svg></a>
-          </div>
-          <figure class="report-figure">
-            <a class="report-preview" href="assets/report-detail-zh.webp" data-report-open aria-label="放大查看體驗紀錄範例" data-i18n-attr="aria-label:aria.enlargeReport">
-              <picture data-localized-image="report">
-                <source srcset="assets/report-preview-zh.webp" type="image/webp" data-zh-srcset="assets/report-preview-zh.webp" data-en-srcset="assets/report-preview-en.webp" />
-                <img src="assets/report-preview-zh.webp" data-zh-src="assets/report-preview-zh.webp" data-en-src="assets/report-preview-en.webp" data-zh-height="1302" data-en-height="1446" alt="Orion 體驗紀錄摘要範例，使用模擬資料" width="2240" height="1302" loading="lazy" data-i18n-attr="alt:alt.reportPreview" />
-              </picture>
-              <span class="report-expand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5" /></svg><span data-i18n="cta.enlargeReport">放大查看紀錄</span></span>
-            </a>
-            <figcaption class="report-caption"><span data-i18n="thesis.previewLabel">一份可以留存的體驗紀錄</span><small data-i18n="thesis.example">畫面為模擬資料示意，非實際體驗結果。</small></figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="questions-section" id="questions">
-        <div class="questions-layout">
-          <div class="consumer-faq">
-            <span class="section-kicker" data-i18n="faq.kicker">開始之前</span>
-            <h2 data-i18n="faq.title">關於體驗，你可能想知道。</h2>
-            <details><summary data-i18n="faq.q1">需要懂腦波，才能體驗嗎？</summary><p data-i18n="faq.a1">不需要。現場人員會協助準備，再跟著畫面與語音引導，感受香氣即可。</p></details>
-            <details><summary data-i18n="faq.q2">這份紀錄能告訴我什麼？</summary><p data-i18n="faq.a2">它呈現當次體驗中，不同香氣相對於起始狀態的腦波反應，提供感受之外的參考，不代表喜好、療效或最適合你的香氣。</p></details>
-            <details><summary data-i18n="faq.q3">這是醫療檢測嗎？</summary><p data-i18n="faq.a3">不是。Orion 用於研究與產品體驗評估，不作為醫療診斷或治療依據。</p></details>
-          </div>
-          <aside class="about-copy" id="team">
-            <span class="section-kicker" data-i18n="team.kicker">關於團隊</span>
-            <h3 data-i18n="team.title">Orion AI Lab</h3>
-            <p data-i18n="team.body">Orion AI Lab 由跨領域的夥伴共同打造，持續打磨配戴、引導與紀錄的每個細節，讓香氣體驗清楚、自然。</p>
-            <p class="partner-note" data-i18n="team.partner">關於產品與體驗，歡迎洽詢我們的合作夥伴。</p>
-          </aside>
-        </div>
-      </section>
-
-      <section class="contact-band" id="contact" data-demo-booking hidden>
-        <div class="contact-copy">
-          <span class="section-kicker dark" data-i18n="contact.kicker">預約展示</span>
-          <h2 data-i18n="contact.title">預約 Orion 展示。</h2>
-          <p data-i18n="contact.body">留下資訊，我們會安排展示、測試體驗或合作討論。送出後會開啟預填郵件。</p>
-          <div class="contact-intents" aria-label="預約目的" data-i18n-attr="aria-label:aria.demoIntents"><span data-i18n="contact.intent1">產品展示</span><span data-i18n="contact.intent2">測試體驗</span><span data-i18n="contact.intent3">研究合作</span><span data-i18n="contact.intent4">資金與策略合作</span></div>
-          <a class="email-fallback" href="mailto:toby.liao.software@gmail.com" data-contact-link><span data-i18n="contact.emailFallback">或直接寄信至 toby.liao.software@gmail.com</span></a>
-        </div>
-        <form class="lead-form" data-lead-form aria-label="Orion 展示預約表單" data-i18n-attr="aria-label:aria.leadForm">
-          <div class="form-grid">
-            <label><span data-i18n="form.name">姓名</span><input type="text" name="name" autocomplete="name" required placeholder="你的姓名" data-i18n-attr="placeholder:form.namePlaceholder" /></label>
-            <label><span data-i18n="form.email">電子郵件</span><input type="email" name="email" autocomplete="email" required placeholder="name@company.com" data-i18n-attr="placeholder:form.emailPlaceholder" /></label>
-            <label><span data-i18n="form.role">你的身分</span><select name="role" required><option value="" data-i18n="form.selectPlaceholder">請選擇</option><option value="partner" data-i18n="form.rolePartner">資金與策略合作方</option><option value="research" data-i18n="form.roleResearch">研究單位</option><option value="brand" data-i18n="form.roleBrand">香氛品牌</option><option value="wellness" data-i18n="form.roleWellness">身心健康與診所場域</option><option value="other" data-i18n="form.roleOther">其他</option></select></label>
-            <label><span data-i18n="form.intent">預約目的</span><select name="intent" required><option value="" data-i18n="form.selectPlaceholder">請選擇</option><option value="demo" data-i18n="form.intentDemo">產品展示</option><option value="test" data-i18n="form.intentTest">測試體驗</option><option value="collab" data-i18n="form.intentCollab">研究合作</option><option value="strategy" data-i18n="form.intentStrategy">資金與策略合作</option></select></label>
-          </div>
-          <label><span data-i18n="form.message">備註</span><textarea name="message" rows="4" placeholder="簡短說明你想了解的展示、測試或合作情境。" data-i18n-attr="placeholder:form.messagePlaceholder"></textarea></label>
-          <button class="button primary form-submit" type="submit"><span data-i18n="form.submit">產生預約郵件</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M11 6l4 4-4 4" /></svg></button>
-          <p class="form-status" data-form-status data-i18n="form.helper">送出後會開啟你的電子郵件應用程式，內容已預填給 Orion 團隊。</p>
-        </form>
-      </section>
-    </main>
-
-    <footer class="site-footer"><span>Orion AI Lab</span><span data-i18n="footer.product">香氣，感受，多一點了解。</span><span data-i18n="footer.summary">僅用於研究與產品評估，不作為醫療診斷工具。</span></footer>
-
-    <dialog class="report-dialog" data-report-dialog aria-labelledby="report-dialog-title">
-      <div class="dialog-heading"><h2 id="report-dialog-title" data-i18n="thesis.dialogTitle">體驗紀錄範例</h2><button type="button" class="dialog-close" data-report-close aria-label="關閉體驗紀錄" data-i18n-attr="aria-label:aria.closeReport" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button></div>
-      <p class="example-note" data-i18n="thesis.example">畫面為模擬資料示意，非實際體驗結果。</p>
-      <picture class="report-dialog-image" data-localized-image="report-detail">
-        <source srcset="assets/report-detail-zh.webp" type="image/webp" data-zh-srcset="assets/report-detail-zh.webp" data-en-srcset="assets/report-detail-en.webp" />
-        <img src="assets/report-detail-zh.webp" data-zh-src="assets/report-detail-zh.webp" data-en-src="assets/report-detail-en.webp" data-zh-height="3068" data-en-height="3212" alt="Orion 體驗紀錄完整範例，使用模擬資料" width="2240" height="3068" loading="lazy" data-i18n-attr="alt:alt.reportScreen" />
-      </picture>
-    </dialog>
-    <script src="script.js?v=20261226-continuous" defer></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orion｜香氣體驗與腦波紀錄</title>
+<meta name="description" content="Orion 為香氛品牌、美容與芳療門市及研究單位提供頭帶、平板與分析軟體。依序體驗六款香氣，記錄與當次無香起點相比的腦波節律分數。">
+<meta name="theme-color" content="#fcfcfa">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://orion.petrichors.xyz/">
+<link rel="alternate" hreflang="zh-Hant" href="https://orion.petrichors.xyz/">
+<link rel="alternate" hreflang="en" href="https://orion.petrichors.xyz/en/">
+<link rel="alternate" hreflang="x-default" href="https://orion.petrichors.xyz/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Orion">
+<meta property="og:title" content="Orion｜香氣體驗與腦波紀錄">
+<meta property="og:description" content="Orion 為香氛品牌、美容與芳療門市及研究單位提供頭帶、平板與分析軟體。依序體驗六款香氣，記錄與當次無香起點相比的腦波節律分數。">
+<meta property="og:url" content="https://orion.petrichors.xyz/">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://orion.petrichors.xyz/assets/orion-sensory-wide.webp">
+<meta property="og:image:alt" content="AI 生成的香氣體驗情境示意，包含平板、頭帶與香氣組。">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/orion-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">跳至主要內容</a>
+<header class="site-header" data-header><a class="brand" href="./" aria-label="Orion 首頁"><img src="assets/orion-mark.svg" width="36" height="36" alt=""><span>Orion</span></a><nav class="desktop-nav" aria-label="主要導覽"><a href="./#workflow">體驗方式</a><a href="./#report">體驗紀錄</a><a href="./#questions">常見問題</a></nav><div class="header-actions"><nav class="language-switch" aria-label="Language"><a href="./" lang="zh-Hant" data-lang-option="zh" aria-current="page">繁中</a><a href="en/" lang="en" data-lang-option="en" >EN</a></nav><button class="menu-button" type="button" data-menu-button data-open-label="開啟選單" data-close-label="關閉選單" aria-label="開啟選單" aria-expanded="false" aria-controls="mobile-navigation"><span></span><span></span></button></div></header><nav class="mobile-nav" id="mobile-navigation" data-mobile-nav aria-label="行動版導覽"><a href="./#workflow">體驗方式</a><a href="./#report">體驗紀錄</a><a href="./#questions">常見問題</a></nav>
+<main id="main-content" tabindex="-1">
+<section class="hero"><figure class="hero-scene"><picture><source media="(max-width:759px) and (orientation:portrait)" srcset="assets/orion-sensory-mobile.webp"><img src="assets/orion-sensory-wide.webp" width="1774" height="887" alt="AI 生成的香氣體驗情境示意，包含平板、頭帶與香氣組。" fetchpriority="high"></picture><figcaption>情境示意圖，由 AI 生成。實際設備與配件以報價單為準。</figcaption></figure><div class="hero-copy"><span class="section-kicker">香氣 × 腦波體驗</span><h1>Orion</h1><p class="hero-tagline">從一縷香氣，
+多一個觀察的角度。</p><p class="hero-description">戴上腦波頭帶，依序聞六款香氣，留下一份和自己起點比較的紀錄。每次約三分鐘，由現場人員協助。</p><div class="hero-actions"><a class="button primary" href="#workflow">認識體驗方式 <span aria-hidden="true">↗</span></a><a class="text-link" href="mailto:toby.liao.software@gmail.com">聯絡我們</a></div></div></section>
+<section class="audience-band"><p>給香氛品牌、美容與芳療門市及研究單位；整套包含腦波頭帶、Android 平板與分析軟體。</p></section>
+<section class="experience-section" id="workflow"><div class="section-heading"><span class="section-kicker">THE EXPERIENCE</span><h2>三步開始，體驗香氣。</h2></div><div class="experience-layout"><ol class="experience-steps"><li><span class="step-number" aria-hidden="true">01</span><div><h3>準備與配戴</h3><p>先閱讀資料使用與安全說明，由現場人員協助配戴並確認訊號。</p></div></li><li><span class="step-number" aria-hidden="true">02</span><div><h3>依序試聞與休息</h3><p>從閉眼、放鬆與均勻呼吸的無香基準開始，再依引導試聞六款香氣。</p></div></li><li><span class="step-number" aria-hidden="true">03</span><div><h3>回看當下紀錄</h3><p>看看不同香氣的反應紀錄，再和自己當下的感受對照。</p></div></li></ol><figure class="experience-photo"><img src="assets/experience-flow.svg" width="960" height="500" alt="腦波頭帶、六款香氣與平板紀錄的流程示意" loading="lazy"><figcaption>流程示意，不代表設備外觀。</figcaption></figure></div><p class="round-note">一輪由同一人完成 2–3 次有效體驗；前兩次都有同一款單獨最高分時完成，否則再做第三次。訊號不佳的場次不列入比較，也不計入一輪。</p><p class="source-note">Orion 使用 InteraXon 的 Muse 腦波頭帶。Muse 是 InteraXon 的商標。</p></section>
+<section class="report-section" id="report"><div class="report-layout"><div class="report-copy"><span class="section-kicker">YOUR RECORD</span><h2>讀懂腦波節律分數</h2><p>腦波節律指標由 α 波、θ 波相對於 β 波的比例換算，只和你當次沒有香氣時的起點比較。分數較高，不代表更喜歡那款香氣，也不代表它能幫助睡眠。</p><p>預設顯示「這次沒有看到明顯差異」。只有差距達到比較條件才指出較高的一款；訊號品質不足時會說明不能比較的原因。</p><a class="text-link" href="#sample-record" data-report-open>查看可閱讀的紀錄範例 <span aria-hidden="true">↗</span></a></div><div id="sample-record"><article class="sample-record"><div class="record-head"><span>ORION</span><span class="demo-badge">模擬範例</span></div><h3>香氣體驗與腦波訊號紀錄</h3><p class="sample-metric">腦波節律指標</p><div class="comparison-result"><strong>這次沒有看到明顯差異</strong><p>這次記錄的六款香氣分數沒有明顯差別，無法指出哪一款較高。這些分數不能用來判斷香氣的效果或是否適合你。</p></div><div class="table-scroll"><table><caption>腦波節律分數</caption><thead><tr><th scope="col">香氣</th><th scope="col">腦波節律分數</th><th scope="col">訊號品質</th></tr></thead><tbody><tr><th scope="row">C000<span class="trial-note">（試次 1）</span></th><td>50.0</td><td>良好</td></tr><tr><th scope="row">C001<span class="trial-note">（試次 2）</span></th><td>52.0</td><td>良好</td></tr><tr><th scope="row">C002<span class="trial-note">（試次 3）</span></th><td>49.0</td><td>良好</td></tr><tr><th scope="row">C003<span class="trial-note">（試次 4）</span></th><td>51.0</td><td>良好</td></tr><tr><th scope="row">C004<span class="trial-note">（試次 5）</span></th><td>48.0</td><td>良好</td></tr><tr><th scope="row">C005<span class="trial-note">（試次 6）</span></th><td>50.0</td><td>良好</td></tr></tbody></table></div><p class="example-note">模擬資料示意，非實際體驗結果。</p></article></div></div></section>
+<section class="questions-section" id="questions"><span class="section-kicker">BEFORE YOU START</span><h2>開始之前，你可能想知道。</h2><div class="consumer-faq"><details><summary>這是醫療檢測嗎？</summary><p>Orion 提供香氣體驗與腦波紀錄，不用於診斷、治療或預防任何疾病，也不評估睡眠品質。</p></details><details><summary>體驗時可以停止嗎？</summary><p>可以。體驗中若有不舒服，請立即停止並告知現場人員。開始前請閱讀安全須知，也可以選擇不參加。</p></details><details><summary>哪些資料會留下來？</summary><p>App 會記錄你填寫的姓名、電子郵件、年齡、睡眠與生活問答，以及腦波訊號。完成紀錄保存在平板，並嘗試上傳到 Orion 雲端；研究用途另外徵求同意。</p></details></div></section>
+<section class="contact-band" id="contact"><div><span class="section-kicker">LET’S TALK</span><h2>想進一步了解 Orion？</h2><p>歡迎來信詢問產品展示與合作資訊。本站目前不開放線上預約。</p></div><a class="button light" href="mailto:toby.liao.software@gmail.com">toby.liao.software@gmail.com <span aria-hidden="true">↗</span></a></section>
+</main>
+<dialog class="report-dialog" data-report-dialog aria-labelledby="report-dialog-title"><div class="dialog-heading"><h2 id="report-dialog-title">紀錄範例</h2><button type="button" class="dialog-close" data-report-close aria-label="關閉" autofocus>×</button></div><article class="sample-record"><div class="record-head"><span>ORION</span><span class="demo-badge">模擬範例</span></div><h3>香氣體驗與腦波訊號紀錄</h3><p class="sample-metric">腦波節律指標</p><div class="comparison-result"><strong>這次沒有看到明顯差異</strong><p>這次記錄的六款香氣分數沒有明顯差別，無法指出哪一款較高。這些分數不能用來判斷香氣的效果或是否適合你。</p></div><div class="table-scroll"><table><caption>腦波節律分數</caption><thead><tr><th scope="col">香氣</th><th scope="col">腦波節律分數</th><th scope="col">訊號品質</th></tr></thead><tbody><tr><th scope="row">C000<span class="trial-note">（試次 1）</span></th><td>50.0</td><td>良好</td></tr><tr><th scope="row">C001<span class="trial-note">（試次 2）</span></th><td>52.0</td><td>良好</td></tr><tr><th scope="row">C002<span class="trial-note">（試次 3）</span></th><td>49.0</td><td>良好</td></tr><tr><th scope="row">C003<span class="trial-note">（試次 4）</span></th><td>51.0</td><td>良好</td></tr><tr><th scope="row">C004<span class="trial-note">（試次 5）</span></th><td>48.0</td><td>良好</td></tr><tr><th scope="row">C005<span class="trial-note">（試次 6）</span></th><td>50.0</td><td>良好</td></tr></tbody></table></div><p class="example-note">模擬資料示意，非實際體驗結果。</p></article></dialog>
+<footer class="site-footer"><a class="brand" href="./">Orion</a><span>香氣體驗與腦波紀錄</span><nav aria-label="更多資訊"><a href="privacy.html">隱私權</a><a href="safety.html">安全須知</a><a href="company.html">公司資訊</a></nav><a href="mailto:toby.liao.software@gmail.com">toby.liao.software@gmail.com</a></footer>
+</body>
 </html>

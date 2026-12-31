@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" fill="none">
+<rect width="960" height="500" rx="24" fill="#edf2ec"/>
+<g stroke="#294f41" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M124 220c0-48 26-81 65-81s65 33 65 81v33c0 56-29 95-65 95s-65-39-65-95z" fill="#fcfcfa"/>
+<path d="M113 223v-24c0-49 32-77 76-77s76 28 76 77v24M119 221h141" stroke-width="13"/>
+<path d="M136 203h19m69 0h19" stroke="#985d49" stroke-width="12"/>
+<path d="M307 248h42m-13-12 13 12-13 12" stroke-width="3"/>
+<rect x="381" y="199" width="28" height="95" rx="7" fill="#fcfcfa"/><rect x="423" y="199" width="28" height="95" rx="7" fill="#fcfcfa"/><rect x="465" y="199" width="28" height="95" rx="7" fill="#fcfcfa"/><rect x="507" y="199" width="28" height="95" rx="7" fill="#fcfcfa"/><rect x="549" y="199" width="28" height="95" rx="7" fill="#fcfcfa"/><rect x="591" y="199" width="28" height="95" rx="7" fill="#fcfcfa"/>
+<path d="M386 187h18m24 0h18m24 0h18m24 0h18m24 0h18m24 0h18" stroke="#985d49" stroke-width="7"/>
+<path d="M651 248h42m-13-12 13 12-13 12" stroke-width="3"/>
+<rect x="725" y="161" width="161" height="190" rx="13" fill="#fcfcfa"/>
+<path d="M747 191h90m-90 20h62" stroke-width="4"/>
+<path d="M750 250h108m-108 23h104m-104 23h109m-109 23h105" stroke-width="9" opacity=".45"/>
+</g>
+<g fill="#294f41" font-family="system-ui,sans-serif" text-anchor="middle"><text x="190" y="405" font-size="18">01 / EEG</text><text x="500" y="405" font-size="18">02 / SCENT</text><text x="806" y="405" font-size="18">03 / RECORD</text></g>
+</svg>
