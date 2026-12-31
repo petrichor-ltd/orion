@@ -12,6 +12,9 @@
 *.synctex.gz
 *.toc
 
+# Internal working notes: GitHub Pages serves every tracked file, so keep these local
+/agent.md
+
 # Non-website document sources and generated deliverables
 /deliverables/
 /output/

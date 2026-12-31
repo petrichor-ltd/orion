@@ -1,4 +1,4 @@
-const DEMO_EMAIL = "toby.liao@petrichor.tw";
+const DEMO_EMAIL = "toby.liao.software@gmail.com";
 const SHOW_DEMO_BOOKING = 0;
 
 const translations = {
@@ -96,7 +96,7 @@ const translations = {
       intent2: "測試體驗",
       intent3: "研究合作",
       intent4: "資金與策略合作",
-      emailFallback: "或直接寄信至 toby.liao@petrichor.tw",
+      emailFallback: "或直接寄信至 toby.liao.software@gmail.com",
     },
     form: {
       name: "姓名",
@@ -237,7 +237,7 @@ const translations = {
       intent2: "Test experience",
       intent3: "Research partnership",
       intent4: "Funding and strategy",
-      emailFallback: "Or email toby.liao@petrichor.tw directly",
+      emailFallback: "Or email toby.liao.software@gmail.com directly",
     },
     form: {
       name: "Name",
@@ -406,7 +406,7 @@ const applyLanguage = (language) => {
     }
   });
 
-  const canonicalUrl = new URL("https://orion.petrichor.tw/");
+  const canonicalUrl = new URL("https://orion.petrichors.xyz/");
   canonicalUrl.searchParams.set("lang", nextLanguage);
   document.querySelector('link[rel="canonical"]')?.setAttribute("href", canonicalUrl.href);
   document.querySelector('meta[property="og:url"]')?.setAttribute("content", canonicalUrl.href);
